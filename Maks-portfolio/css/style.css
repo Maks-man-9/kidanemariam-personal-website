@@ -1,7 +1,3 @@
-/* =====================================
-   1. GENERAL STYLES
-===================================== */
-
 * {
   margin: 0;
   padding: 0;
@@ -20,9 +16,6 @@ a {
   text-decoration: none;
 }
 
-/* =====================================
-   2. NAVIGATION
-===================================== */
 
 header {
   background-color: #ffffff;
@@ -71,9 +64,6 @@ header {
   color: #6feb6d;
 }
 
-/* =====================================
-   3. HOME SECTION
-===================================== */
 
 .Home {
   min-height: 85vh;
@@ -131,7 +121,7 @@ header {
   font-weight: bold;
   border: none;
   cursor: pointer;
-  /**transition: 0.3s;*/
+  
 }
 
 .prj {
@@ -153,9 +143,7 @@ header {
   color: #ffffff;
 }
 
-/* =====================================
-   4. SECTION HEADINGS
-===================================== */
+
 
 .heading {
   text-align: center;
@@ -175,9 +163,7 @@ header {
   margin-top: 5px;
 }
 
-/* =====================================
-   5. ABOUT SECTION
-===================================== */
+
 
 .About {
   background-color: #596d549f;
@@ -242,9 +228,7 @@ header {
   margin-top: 10px;
 }
 
-/* =====================================
-   6. EDUCATION SECTION
-===================================== */
+
 
 .Education {
   padding: 80px 10%;
@@ -288,9 +272,7 @@ header {
   font-size: 14px;
 }
 
-/* =====================================
-   7. SKILLS SECTION
-===================================== */
+
 
 .skill {
   background-color: #596d549f;
@@ -328,9 +310,7 @@ header {
   color: #000000;
 }
 
-/* =====================================
-   8. PROJECTS SECTION
-===================================== */
+
 
 .Projects {
   padding: 80px 10%;
@@ -346,7 +326,7 @@ header {
   margin: auto;
 }
 
-/* Project Cards */
+
 
 .project-card {
   background-color: #ffffff;
@@ -361,7 +341,7 @@ header {
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 
-/* Project Preview Areas */
+
 
 .project-image {
   height: 170px;
@@ -390,7 +370,7 @@ header {
   background-color: #4b91a8;
 }
 
-/* Project Information */
+
 
 .project-info {
   padding: 25px;
@@ -408,7 +388,7 @@ header {
   font-size: 14px;
 }
 
-/* Project Technology Tags */
+
 
 .project-tech {
   display: flex;
@@ -428,14 +408,14 @@ header {
 .project-tech span:hover {
   background-color: #9fd4ab;
 }
-/* Project Status */
+
 
 .project-info .project-status {
   color: #1685d1;
   font-weight: bold;
 }
 
-/* Completed Project Status */
+
 
 .project-info .project-status.completed {
   display: inline-block;
@@ -448,7 +428,7 @@ header {
   margin-top: 15px;
 }
 
-/* Project Action Buttons */
+
 
 .project-links {
   display: flex;
@@ -472,9 +452,7 @@ header {
   background-color: #4efd51;
   transform: translateY(-3px);
 }
-/* ===================
-   8B. INTERESTS
-====================== */
+
 .Interests {
   padding: 80px 10%;
   background-color: #596d549f;
@@ -488,7 +466,7 @@ header {
   max-width: 1100px;
   margin: auto;
 }
-/* Interests Cards */
+
 
 .interest-card {
   padding: 30px 25px;
@@ -515,9 +493,7 @@ header {
   color: #000000;
   font-size: 15px;
 }
-/* ===================
-   8B. journal
-====================== */
+
 .Journal {
   padding: 80px 10%;
   background-color: #263238;
@@ -531,7 +507,7 @@ header {
   margin: auto;
 }
 
-/* Journal Cards */
+
 
 .journal-card {
   background-color: #ffffff;
@@ -583,9 +559,7 @@ header {
   font-weight: bold;
 }
 
-/* =====================================
-   9. CONTACT SECTION
-===================================== */
+
 
 .contact-section {
   background-color: #596d549f;
@@ -629,7 +603,7 @@ header {
   color: #ffffff;
 }
 
-/* Vertical Social Media Links */
+
 
 .social-links {
   display: flex;
@@ -663,7 +637,7 @@ header {
   transform: translateX(7px);
 }
 
-/* Contact Form */
+
 
 .contact-form {
   display: flex;
@@ -700,9 +674,6 @@ header {
   font-size: 14px;
 }
 
-/* =====================================
-   10. FOOTER
-===================================== */
 
 .footer {
   background-color: #263238;
